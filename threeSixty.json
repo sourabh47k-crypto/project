@@ -1,0 +1,155 @@
+{
+  "version": "3.119.37125.0",
+  "course_id": "6qLJ2mDMlFI",
+  "title": "Inventory Mangement D",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Intro Scene"
+    },
+    {
+      "title": "Inventory Management"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6hBLVSA9nFo",
+      "title": "Inventory Management",
+      "scene_index": "2.1"
+    },
+    {
+      "id": "67MTlMmix2E",
+      "title": "Untitled Slide",
+      "scene_index": "2.2"
+    },
+    {
+      "id": "5wTQCzzXBHF",
+      "title": "Untitled Slide",
+      "scene_index": "2.3"
+    },
+    {
+      "id": "6Ve7PEMCnig",
+      "title": "Untitled Slide",
+      "scene_index": "2.4"
+    },
+    {
+      "id": "5xqgF6fwqj1",
+      "title": "Untitled Slide",
+      "scene_index": "2.5"
+    },
+    {
+      "id": "5eC0PLWbsVU",
+      "title": "Untitled Slide",
+      "scene_index": "2.6"
+    },
+    {
+      "id": "6d1ffSCfBcj",
+      "title": "Untitled Slide",
+      "scene_index": "2.7"
+    },
+    {
+      "id": "67TiBZoP78U",
+      "title": "Untitled Slide",
+      "scene_index": "2.8"
+    },
+    {
+      "id": "6YC4DuSUh9A",
+      "title": "Untitled Slide",
+      "scene_index": "2.9"
+    },
+    {
+      "id": "6ljtBKynosK",
+      "title": "Untitled Slide",
+      "scene_index": "2.10"
+    },
+    {
+      "id": "6pac68BgCKV",
+      "title": "Untitled Slide",
+      "scene_index": "2.11"
+    },
+    {
+      "id": "5w1nXVBb3u9",
+      "title": "Untitled Slide",
+      "scene_index": "2.12"
+    },
+    {
+      "id": "60WwKxExhHi",
+      "title": "Untitled Slide",
+      "scene_index": "2.13"
+    },
+    {
+      "id": "6TITUBhMaZp",
+      "title": "Untitled Slide",
+      "scene_index": "2.14"
+    },
+    {
+      "id": "6luRbNf2hfv",
+      "title": "Untitled Slide",
+      "scene_index": "2.15"
+    },
+    {
+      "id": "6FBoVxrMlDj",
+      "title": "Untitled Slide",
+      "scene_index": "2.16"
+    },
+    {
+      "id": "6Aqtw3YlNQb",
+      "title": "Untitled Slide",
+      "scene_index": "2.17"
+    },
+    {
+      "id": "64Sxy2TbK8C",
+      "title": "Untitled Slide",
+      "scene_index": "2.18"
+    },
+    {
+      "id": "5gfsJRMKaKn",
+      "title": "Untitled Slide",
+      "scene_index": "2.19"
+    },
+    {
+      "id": "6WsJ5a3lyih",
+      "title": "Untitled Slide",
+      "scene_index": "2.20"
+    },
+    {
+      "id": "5kTS8mXvGmw",
+      "title": "Untitled Slide",
+      "scene_index": "2.21"
+    },
+    {
+      "id": "69Gt9tbUx0l",
+      "title": "Untitled Slide",
+      "scene_index": "2.22"
+    },
+    {
+      "id": "6OM6SD1Sk1K",
+      "title": "Untitled Slide",
+      "scene_index": "2.23"
+    },
+    {
+      "id": "6YLRQCzrfeY",
+      "title": "Untitled Slide",
+      "scene_index": "2.24"
+    },
+    {
+      "id": "6ekeJmHYxsu",
+      "title": "Untitled Slide",
+      "scene_index": "2.25"
+    },
+    {
+      "id": "6D7A6Hyp3pq",
+      "title": "Thank You",
+      "scene_index": "2.26"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 1220,
+    "height": 658
+  },
+  "stage": {
+    "width": 960,
+    "height": 540
+  }
+}
